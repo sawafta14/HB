@@ -1,0 +1,6 @@
+{
+  "name": "Ali's Birthday Surprise",
+  "description": "A beautiful, interactive, and emotional birthday surprise webpage dedicated to Ali on his birthday (June 21, 2007).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
